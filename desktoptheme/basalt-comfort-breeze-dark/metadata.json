@@ -11,8 +11,7 @@
         "Id": "basalt-comfort-breeze-dark",
         "License": "LGPL",
         "Name": "basalt-comfort-breeze-dark",
-        "Version": "1.0",
-        "Website": "https://gitlab.com/basalt-linux"
+        "Version": "1.0"
     },
     "X-Plasma-API": "5.0"
 }
