@@ -8,7 +8,7 @@ ColorScheme=BasaltDark
 widgetStyle=breeze
 
 [kdeglobals][Icons]
-Theme=Papirus-Dark
+Theme=Basalt
 
 [kwinrc][DesktopSwitcher]
 LayoutName=org.kde.breeze.desktop

@@ -7,7 +7,7 @@ Standards-Version: 4.7.0
 
 Package: basalt-kde-theme
 Architecture: all
-Depends: ${misc:Depends}, papirus-icon-theme, breeze, breeze-cursor-theme
+Depends: ${misc:Depends}, basalt-icon-theme, breeze, breeze-cursor-theme
 Description: Plasma look and feel theme for Basalt Linux
  Light and dark global themes for the Basalt Linux KDE edition,
  with matching colour schemes, splash screens and previews.
