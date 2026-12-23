@@ -1,0 +1,16 @@
+Source: basalt-kde-theme
+Section: kde
+Priority: optional
+Maintainer: Basalt Linux
+Build-Depends: debhelper-compat (= 13)
+Standards-Version: 4.7.0
+Homepage: https://gitlab.com/basalt-linux
+
+Package: basalt-kde-theme
+Architecture: all
+Depends: ${misc:Depends}, papirus-icon-theme, breeze, breeze-cursor-theme
+Description: Plasma look and feel theme for Basalt Linux
+ Light and dark global themes for the Basalt Linux KDE edition,
+ with matching colour schemes, splash screens and previews.
+ Icon theme Papirus and cursor theme breeze_cursors are selected
+ in the theme defaults.

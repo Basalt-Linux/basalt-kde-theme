@@ -1,0 +1,16 @@
+{
+    "KPackageStructure": "Plasma/LookAndFeel",
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Basalt Linux"
+            }
+        ],
+        "Category": "",
+        "Description": "Basalt Linux dark look and feel theme",
+        "Id": "org.basalt.dark.desktop",
+        "License": "GPL-3.0-or-later",
+        "Name": "Basalt Dark",
+        "Website": "https://gitlab.com/basalt-linux"
+    }
+}
