@@ -21,7 +21,7 @@ library=org.kde.breeze
 theme=Breeze
 
 [plasmarc][Theme]
-name=basalt-comfort-breeze-dark
+name=basalt-comfort-breeze-light
 
 [Wallpaper]
 Image=BasaltLight1

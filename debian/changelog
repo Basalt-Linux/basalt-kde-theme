@@ -1,3 +1,9 @@
+basalt-kde-theme (2.2) trixie; urgency=medium
+
+  * Light desktoptheme for the light global theme.
+
+ -- Basalt Linux  Wed, 23 Dec 2026 19:30:00 +0500
+
 basalt-kde-theme (2.1) trixie; urgency=medium
 
   * Set Basalt wallpaper in light and dark theme defaults.

@@ -1,0 +1,17 @@
+{
+    "KPlugin": {
+        "Authors": [
+            {
+                "Name": "Basalt Linux"
+            }
+        ],
+        "Category": "",
+        "Description": "Basalt Comfort Breeze Light",
+        "EnabledByDefault": true,
+        "Id": "basalt-comfort-breeze-light",
+        "License": "LGPL",
+        "Name": "basalt-comfort-breeze-light",
+        "Version": "1.0"
+    },
+    "X-Plasma-API": "5.0"
+}
