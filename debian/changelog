@@ -1,3 +1,12 @@
+basalt-kde-theme (2.5) trixie; urgency=medium
+
+  * Ship a desktop layout in both global themes that recreates the
+    Basalt panel (Basalt launcher icon and Dolphin, Firefox, Konsole
+    and Discover pinned), so applying the theme layout no longer
+    falls back to the Breeze layout and its default panel.
+
+ -- Basalt Linux  Wed, 23 Dec 2026 21:44:46 +0500
+
 basalt-kde-theme (2.4) trixie; urgency=medium
 
   * Correct icon theme name in package description.
@@ -28,3 +37,4 @@ basalt-kde-theme (2.0) trixie; urgency=medium
     schemes, splash screens and previews.
 
  -- Basalt Linux  Wed, 23 Dec 2026 13:14:44 +0500
+
